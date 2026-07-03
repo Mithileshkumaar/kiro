@@ -1,0 +1,121 @@
+.card {
+  background: #1a1f2e;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 1rem;
+  margin: 0.5rem 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.type {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #6b7280;
+  letter-spacing: 0.05em;
+}
+
+.status {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+}
+
+.open {
+  background: #064e3b;
+  color: #34d399;
+}
+
+.closed {
+  background: #374151;
+  color: #9ca3af;
+}
+
+.question {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #e4e6eb;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.option {
+  position: relative;
+  background: #111827;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  text-align: left;
+  color: #e4e6eb;
+  overflow: hidden;
+  transition: border-color 0.2s;
+  font-size: 0.9rem;
+}
+
+.option:hover:not(.disabled) {
+  border-color: #3b82f6;
+}
+
+.voted {
+  border-color: #3b82f6 !important;
+}
+
+.disabled {
+  cursor: default;
+}
+
+.optionBar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: rgba(59, 130, 246, 0.15);
+  transition: width 0.3s ease;
+  z-index: 0;
+}
+
+.optionLabel {
+  position: relative;
+  z-index: 1;
+}
+
+.optionPct {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.8rem;
+  color: #6b7280;
+  z-index: 1;
+}
+
+.closeBtn {
+  margin-top: 0.75rem;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.25rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+}
+
+.closeBtn:hover {
+  background: #2563eb;
+}
+
+.result {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: #34d399;
+}

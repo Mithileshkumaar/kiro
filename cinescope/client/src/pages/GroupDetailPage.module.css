@@ -1,0 +1,300 @@
+.page {
+  display: flex;
+  height: calc(100vh - 60px);
+  overflow: hidden;
+}
+
+.loading {
+  padding: 2rem;
+  text-align: center;
+  color: #6b7280;
+}
+
+.sidebar {
+  width: 280px;
+  flex-shrink: 0;
+  background: #111827;
+  border-right: 1px solid #1f2937;
+  overflow-y: auto;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.groupHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.groupAvatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.groupAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.groupAvatarFallback {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: white;
+}
+
+.groupName {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #e4e6eb;
+}
+
+.groupMeta {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.groupDesc {
+  font-size: 0.85rem;
+  color: #9ca3af;
+  padding: 0.5rem;
+  background: #1a1f2e;
+  border-radius: 8px;
+}
+
+.section h3 {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.memberList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.member {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #d1d5db;
+}
+
+.memberAvatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.memberAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.memberAvatarFallback {
+  width: 100%;
+  height: 100%;
+  background: #374151;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #9ca3af;
+}
+
+.hostBadge {
+  background: #1d4ed8;
+  color: #93c5fd;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  margin-left: auto;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.inviteBtn {
+  background: #1f2937;
+  border: 1px solid #374151;
+  color: #e4e6eb;
+  padding: 0.5rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.inviteBtn:hover {
+  background: #374151;
+}
+
+.pollBtn {
+  background: #1d4ed8;
+  border: none;
+  color: white;
+  padding: 0.5rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.pollBtn:hover {
+  background: #1e40af;
+}
+
+.leaveBtn {
+  background: transparent;
+  border: 1px solid #374151;
+  color: #ef4444;
+  padding: 0.5rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.leaveBtn:hover {
+  background: rgba(239, 68, 68, 0.1);
+  border-color: #ef4444;
+}
+
+.pollForm {
+  background: #1a1f2e;
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.pollForm h3 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #e4e6eb;
+}
+
+.select,
+.input {
+  background: #111827;
+  border: 1px solid #374151;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  color: #e4e6eb;
+  font-size: 0.85rem;
+  outline: none;
+  width: 100%;
+}
+
+.select:focus,
+.input:focus {
+  border-color: #3b82f6;
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.movieCheckList {
+  max-height: 150px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.movieCheck {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  color: #d1d5db;
+  cursor: pointer;
+}
+
+.addOptionBtn {
+  background: transparent;
+  border: 1px dashed #374151;
+  color: #6b7280;
+  padding: 0.4rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  width: 100%;
+  margin-top: 0.4rem;
+}
+
+.addOptionBtn:hover {
+  border-color: #3b82f6;
+  color: #3b82f6;
+}
+
+.pollFormActions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.cancelBtn {
+  flex: 1;
+  background: transparent;
+  border: 1px solid #374151;
+  color: #9ca3af;
+  padding: 0.4rem;
+  border-radius: 6px;
+  font-size: 0.82rem;
+}
+
+.submitBtn {
+  flex: 1;
+  background: #3b82f6;
+  border: none;
+  color: white;
+  padding: 0.4rem;
+  border-radius: 6px;
+  font-size: 0.82rem;
+}
+
+.submitBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.chatArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chatHeader {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #1f2937;
+  background: #0f1624;
+}
+
+.chatHeader h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #e4e6eb;
+}
